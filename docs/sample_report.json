@@ -1,0 +1,89 @@
+{
+  "po": "PO/26/773",
+  "challans": [
+    "DC-1421",
+    "DC-2369",
+    "DC-2681",
+    "DC-4143",
+    "DC-6492"
+  ],
+  "bills": [
+    "RA-01",
+    "RA-02"
+  ],
+  "findings": [
+    {
+      "bill": "RA-02",
+      "type": "duplicate_challan",
+      "code": "DC-2369",
+      "message": "DC-2369 was already billed in RA-01",
+      "amount_at_risk": 289039.52,
+      "evidence": [
+        {
+          "file": "BILL_RA-02.jpg",
+          "row": 5,
+          "bbox": [
+            83,
+            321,
+            625,
+            359
+          ],
+          "text": "DC-2369",
+          "confidence": 1.0,
+          "reread": false
+        },
+        {
+          "file": "DC_DC-2369.jpg",
+          "row": 2,
+          "bbox": [
+            84,
+            204,
+            320,
+            235
+          ],
+          "text": "DC-2369",
+          "confidence": 0.94,
+          "reread": false
+        }
+      ],
+      "status": "confirmed"
+    },
+    {
+      "bill": "RA-02",
+      "type": "rate_mismatch",
+      "code": "SND-MSAND",
+      "message": "billed at 1,832.00, PO rate is 1,672.00",
+      "amount_at_risk": 10417.6,
+      "evidence": [
+        {
+          "file": "BILL_RA-02.jpg",
+          "row": 7,
+          "bbox": [
+            879,
+            446,
+            989,
+            477
+          ],
+          "text": "1,832.00",
+          "confidence": 0.827,
+          "reread": false
+        },
+        {
+          "file": "PO_PO-26-773.jpg",
+          "row": 9,
+          "bbox": [
+            874,
+            526,
+            982,
+            557
+          ],
+          "text": "1,672.00",
+          "confidence": 0.86,
+          "reread": false
+        }
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "amount_at_risk": 299457.12
+}

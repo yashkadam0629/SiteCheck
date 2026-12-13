@@ -1,0 +1,70 @@
+{
+  "projects": 24,
+  "pages": 167,
+  "extraction_accuracy": {
+    "PO reference": 1.0,
+    "amount": 0.9964,
+    "challans cited": 1.0,
+    "date": 1.0,
+    "doc number": 1.0,
+    "item code": 0.9962,
+    "quantity": 0.9943,
+    "rate": 0.9964,
+    "total": 1.0
+  },
+  "extraction_fields_total": 2209,
+  "extraction_fields_correct": 2202,
+  "detection": {
+    "precision": 0.9143,
+    "recall": 1.0,
+    "true_positives": 32,
+    "false_positives": 3,
+    "missed": 0
+  },
+  "by_type": {
+    "arithmetic": {
+      "found": 7,
+      "false_alarm": 0,
+      "missed": 0
+    },
+    "duplicate_challan": {
+      "found": 3,
+      "false_alarm": 0,
+      "missed": 0
+    },
+    "not_in_po": {
+      "found": 4,
+      "false_alarm": 0,
+      "missed": 0
+    },
+    "over_billed": {
+      "found": 5,
+      "false_alarm": 2,
+      "missed": 0
+    },
+    "rate_mismatch": {
+      "found": 6,
+      "false_alarm": 0,
+      "missed": 0
+    },
+    "total_mismatch": {
+      "found": 2,
+      "false_alarm": 1,
+      "missed": 0
+    },
+    "unknown_challan": {
+      "found": 5,
+      "false_alarm": 0,
+      "missed": 0
+    }
+  },
+  "clean_projects": 6,
+  "clean_projects_with_any_alarm": 0,
+  "needs_human_check": {
+    "check_reading_flags": 0,
+    "check_reading_flags_that_were_real": 0
+  },
+  "seconds_per_page_median": 1.95,
+  "amount_at_risk_flagged_inr": 2497931.02,
+  "llm_calls": 0
+}
